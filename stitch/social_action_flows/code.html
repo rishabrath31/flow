@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-dim": "#17a8ec",
+              "on-secondary-container": "#e1d0ff",
+              "secondary-container": "#6001d1",
+              "secondary-fixed-dim": "#d0b8ff",
+              "secondary-dim": "#8a4cfc",
+              "outline": "#6d758c",
+              "secondary": "#af88ff",
+              "primary": "#a7a5ff",
+              "on-surface-variant": "#a3aac4",
+              "on-tertiary-fixed-variant": "#003d5a",
+              "inverse-on-surface": "#4d556b",
+              "on-error": "#490013",
+              "surface-container-low": "#091328",
+              "secondary-fixed": "#dcc9ff",
+              "tertiary": "#61c2ff",
+              "surface-dim": "#060e20",
+              "tertiary-fixed-dim": "#25adf1",
+              "surface-variant": "#192540",
+              "on-primary": "#1c00a0",
+              "on-tertiary-fixed": "#001a29",
+              "outline-variant": "#40485d",
+              "inverse-surface": "#faf8ff",
+              "inverse-primary": "#4e45e4",
+              "surface-bright": "#1f2b49",
+              "error-container": "#a70138",
+              "surface": "#060e20",
+              "surface-container": "#0f1930",
+              "primary-fixed-dim": "#8885ff",
+              "on-background": "#dee5ff",
+              "surface-container-high": "#141f38",
+              "on-surface": "#dee5ff",
+              "on-tertiary": "#003b56",
+              "surface-container-highest": "#192540",
+              "error": "#ff6e84",
+              "on-primary-fixed-variant": "#1a0099",
+              "error-dim": "#d73357",
+              "on-secondary-fixed": "#430097",
+              "on-secondary-fixed-variant": "#6514d6",
+              "on-secondary": "#2b0065",
+              "tertiary-container": "#34b5fa",
+              "primary-fixed": "#9795ff",
+              "tertiary-fixed": "#40bbff",
+              "surface-tint": "#a7a5ff",
+              "primary-dim": "#645efb",
+              "surface-container-lowest": "#000000",
+              "on-primary-container": "#14007e",
+              "on-primary-fixed": "#000000",
+              "background": "#060e20",
+              "on-error-container": "#ffb2b9",
+              "primary-container": "#9795ff",
+              "on-tertiary-container": "#003047"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #060e20;
+            color: #dee5ff;
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+        .editorial-gradient {
+            background: linear-gradient(135deg, #a7a5ff 0%, #645efb 100%);
+        }
+        .glass-panel {
+            background: rgba(25, 37, 64, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#091328]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden">
+<img alt="User profile photo" data-alt="Close up portrait of a stylish young man with warm lighting and a neutral blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhDmWj4Ax1gdyaPrJGB7eweCGhepWrFOrZoyFJCZLFKPGQC0xgdyO3bY-72_jB7sPZcKcp5CeX4LEF_2VSjzWWL-Ki_EJJ_pUcrk6Mvz19KocPnZ58cseSjvpLQXPdehFxXo3NB8VHr4Vi87zWOctiltRQhvIZdMg9mpvXuvIF_To2GVoicU1DmZ9d-uIckdZ3T_lsPvzCetPEE_rVRyqWwSqxea4atELj4J0tOFcTqaUW2iRcqR7wpjlavuRmoYgdbEUsWFGZxM-o"/>
+</div>
+<h1 class="plus-jakarta-sans font-bold text-2xl tracking-tight text-[#a7a5ff]">Editorial Vitality</h1>
+</div>
+<button class="text-[#a7a5ff] hover:bg-[#0f1930] transition-colors p-2 rounded-full">
+<span class="material-symbols-outlined" data-icon="group_work">group_work</span>
+</button>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto space-y-12">
+<!-- Section: Create Post -->
+<section class="space-y-6">
+<h2 class="font-headline text-3xl font-extrabold tracking-tight">Express</h2>
+<div class="bg-surface-container rounded-lg p-6 space-y-4">
+<div class="space-y-2">
+<textarea class="w-full bg-surface-container-lowest border-none rounded-lg p-4 text-on-surface placeholder-outline focus:ring-2 focus:ring-primary/20 min-h-[120px] resize-none" placeholder="What's evolving in your world?"></textarea>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex items-center gap-2 bg-surface-container-high px-4 py-2 rounded-full hover:bg-surface-bright transition-all">
+<span class="material-symbols-outlined text-secondary" data-icon="image">image</span>
+<span class="text-sm font-medium">Add Photo</span>
+</button>
+<select class="bg-surface-container-high border-none rounded-full px-4 py-2 text-sm font-medium focus:ring-0">
+<option>Batch</option>
+<option>House</option>
+<option>Group</option>
+</select>
+</div>
+<!-- Suggested Action Pulse -->
+<div class="glass-panel p-5 rounded-lg border-l-4 border-tertiary flex items-center justify-between">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 editorial-gradient rounded-full flex items-center justify-center text-white">
+<span class="material-symbols-outlined" data-icon="auto_awesome">auto_awesome</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Turn this into a Flow?</p>
+<p class="text-xs text-on-surface-variant">Connect with others on this journey.</p>
+</div>
+</div>
+<button class="text-tertiary font-bold text-sm uppercase tracking-wider">Create</button>
+</div>
+<button class="w-full editorial-gradient py-4 rounded-full font-bold text-lg shadow-[0px_24px_48px_rgba(100,94,251,0.2)] active:scale-95 transition-transform">
+                    Post Update
+                </button>
+</div>
+</section>
+<!-- Section: Create Flow -->
+<section class="space-y-6">
+<div class="flex items-baseline justify-between">
+<h2 class="font-headline text-3xl font-extrabold tracking-tight">Initiate Flow</h2>
+<span class="text-secondary text-xs font-bold uppercase tracking-widest">Action Required</span>
+</div>
+<div class="bg-surface-container-low rounded-lg p-8 space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold text-outline-variant uppercase tracking-widest px-2">Flow Name</label>
+<input class="w-full bg-surface-container-lowest border-none rounded-lg p-4 focus:ring-2 focus:ring-primary/20" placeholder="e.g., Quantum Theory Deep-Dive" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold text-outline-variant uppercase tracking-widest px-2">Type</label>
+<div class="flex gap-2">
+<button class="flex-1 py-3 rounded-lg bg-secondary text-on-secondary text-sm font-bold">Study</button>
+<button class="flex-1 py-3 rounded-lg bg-surface-container-highest text-on-surface-variant text-sm font-bold">Activity</button>
+</div>
+</div>
+</div>
+<div class="space-y-4">
+<label class="text-xs font-bold text-outline-variant uppercase tracking-widest px-2">Invite Network</label>
+<div class="flex -space-x-3 overflow-hidden p-2">
+<img alt="avatar" class="inline-block h-12 w-12 rounded-full ring-4 ring-surface-container-low" data-alt="close up of a smiling woman with glasses in an urban setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBpMfDmNZOqSyusVjoHRKvZ4iQ5M0xgqwG4mK9gRT2GRPq9ZmaTWFTkZ0LYqPGnnsWqw7XLpNCZQwgNln7i5A-7qRduenHNwBVnQdQviT_5uT4ADjlw3K7AlR9Up9BlJ0fAJjBorlIN22WuuJ4ZLbT4R8Pb_UTKcmCiZrPsQlj1rZl0CF2pOc6VSzkFgUl7a2VWWd8QBIBfA6tzWvyFlfa-2-n8UZ0X_zV4gwnfKGu-o2yIc2-TlztXGdxFpvu-qSBYvPOJCceizn-4"/>
+<img alt="avatar" class="inline-block h-12 w-12 rounded-full ring-4 ring-surface-container-low" data-alt="headshot of a man with short beard and professional expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2gaQ1GhW5ypVa5Ym9MrsuSlW2l50qyv718DsjcFIl9r_rpUhXI7SXkxLVJXN8IhIkk7S18aSODitknzvKKFUgpBwn1RJWBFR4gD1MDeG3_pg1yYracTBvYPTsMG_vpd7C9Sn_8BHXprv9rSgROHD3v2o2YqNicAm9q2vRjnWd0LBfRxLwH0HQgB12yqAtcTE4ewTFu8eAN-kZAOwrgcHLxOq54TXquZN9nUHdYfb6HYdxWAwyxY3ZfHNgpN-47gcWy395464Ludo-"/>
+<img alt="avatar" class="inline-block h-12 w-12 rounded-full ring-4 ring-surface-container-low" data-alt="portrait of a young girl with curly hair and soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLq-IF9yOsoSAHL2zxYOzgX3m-KNIRKciG7iKs7sHHX3Z-yi33ftdRk1tggvlPMho1uosubqdiSuyo_s_13Mbov9KtRE7sxKgLg2JlYDvA03NwT4f3omYff0QfkUBlKxnNWoQvl_b-pYnXxIh7ha8L1lotq01hQJ40D5xrLUaka2PZDuEISt2wvXmEf64Y7Y8wZPFjZd2ipJe4dHyhCDzfZ1N7acnUGd10uYr5Vn-tLgN9DvRbpM4JS4T98ppZN8PCCZ7MWLpwvxPr"/>
+<div class="h-12 w-12 rounded-full ring-4 ring-surface-container-low bg-surface-bright flex items-center justify-center text-primary font-bold">
+<span class="material-symbols-outlined" data-icon="add">add</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section: Flows List -->
+<section class="space-y-6">
+<h2 class="font-headline text-3xl font-extrabold tracking-tight">Active Flows</h2>
+<div class="grid grid-cols-1 gap-6">
+<!-- Flow Card 1 -->
+<div class="bg-surface-container p-6 rounded-lg space-y-6 transition-all hover:translate-y-[-4px]">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold">Creative Directing 101</h3>
+<p class="text-sm text-on-surface-variant">12 Members Active</p>
+</div>
+<span class="bg-tertiary/10 text-tertiary text-[10px] font-black px-3 py-1 rounded-full uppercase tracking-tighter">Verified Flow</span>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold text-outline">
+<span>PROGRESS</span>
+<span>68%</span>
+</div>
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden">
+<div class="bg-tertiary h-full w-[68%] rounded-full shadow-[0_0_12px_rgba(97,194,255,0.4)]"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-surface-container overflow-hidden">
+<img alt="member" data-alt="Close up of a man with glasses and serious expression" src="https://lh3.googleusercontent.com/aida-public/AB6AXuByRViIjmMa8zH3nFjwdKhFLgTBeJbEr396pwclKQHDNtzKbWmtLesvn7mFc9w8TK0RdwayKET4eX2ircU309fxSzobEbqj5VfP2e7Dg3-NtfwPCnHGKbD924BEP45QeaeO67OP0DKd3q8locvGSZMg5PFChnXHxP4HHBltZsP5SBA9KVVvaMn6hgSDcpWzLpZT6-LztWFyaG1bHkMDUJrsRbyzNKWpfgMy05g1_7QmaQuU96vff8tqVBtgrCMzBGLwmy8wuzoPvUfk"/>
+</div>
+<div class="w-8 h-8 rounded-full border-2 border-surface-container overflow-hidden">
+<img alt="member" data-alt="Portrait of a young woman laughing in soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnTyB9DvufI4aBpu7vHFf5wPCLUsMRIUUh6_ivG6K7uOGU97Ru3cm8ySjeBptTyfzH2Mh53P471UONwfX2UwO03TsQa2ZDCk1S-ABFPo8vD7JglTqs1gAgkizohsnBGeagyVQ-b1MxdM_qxej8KTRmPxw6yBBBuPk4pn3eglTAmhdd-lZv_PwV-ST2W8l-VHcnhekvFvrQ3tZsjMn1NEgGv83rQiXAlaIsybsOc3sXlDQATBDBUG_ndkOHOcpWNnR5dtRmqvvtpHjk"/>
+</div>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1">
+                            Resume <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+</div>
+<!-- Flow Card 2 -->
+<div class="bg-surface-container-high p-6 rounded-lg space-y-6 transition-all hover:translate-y-[-4px]">
+<div class="flex justify-between items-start">
+<div class="space-y-1">
+<h3 class="font-headline text-xl font-bold">Morning Ritual: Deep Work</h3>
+<p class="text-sm text-on-surface-variant">4 Friends Joined</p>
+</div>
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+<span class="text-[10px] font-bold text-secondary uppercase">Live</span>
+</div>
+</div>
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold text-outline">
+<span>SESSION TIME</span>
+<span>15/45m</span>
+</div>
+<div class="w-full bg-surface-container-low h-2 rounded-full overflow-hidden">
+<div class="bg-secondary h-full w-[33%] rounded-full"></div>
+</div>
+</div>
+<div class="flex items-center justify-between pt-2">
+<div class="flex -space-x-2">
+<div class="w-8 h-8 rounded-full border-2 border-surface-container-high overflow-hidden">
+<img alt="member" data-alt="Portrait of a woman looking thoughtfully away" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCH8cTYmPJwKZQXgbxxcOeAZr_ja4sib4nVu8hvf2ba-tQFhgcZrbI6AE2awB3dh6P9nAR1seaHojpBMOB13vZmM12UIk016gFgLe57-gJH1kRoRZdia3gPxDUV2YlVH2-O_OMlTIBck4Yoz5pAZbOsqU_b_u3XCJrsWImrLL1gRf6CQbDoKphRestMsjYyOkmyMaKZjTk-eDeLxiYVclFoNty9QhZE1jPdDxDV51DkldcS2gGLph6wwq3aI9qgJ-GFueNIytHT4_CE"/>
+</div>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2 rounded-full text-sm font-bold">
+                            Join Session
+                        </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Bottom Navigation -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#060e20]/60 backdrop-blur-xl rounded-t-[2rem] shadow-[0px_-24px_48px_rgba(0,0,0,0.4)]">
+<div class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="home">home</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-gradient-to-br from-[#a7a5ff] to-[#645efb] text-white rounded-full px-6 py-2 transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="insights">insights</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Flows</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="forum">forum</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Chat</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="person">person</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</div>
+</nav>
+</body></html>

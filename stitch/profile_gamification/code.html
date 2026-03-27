@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-dim": "#17a8ec",
+              "on-secondary-container": "#e1d0ff",
+              "secondary-container": "#6001d1",
+              "secondary-fixed-dim": "#d0b8ff",
+              "secondary-dim": "#8a4cfc",
+              "outline": "#6d758c",
+              "secondary": "#af88ff",
+              "primary": "#a7a5ff",
+              "on-surface-variant": "#a3aac4",
+              "on-tertiary-fixed-variant": "#003d5a",
+              "inverse-on-surface": "#4d556b",
+              "on-error": "#490013",
+              "surface-container-low": "#091328",
+              "secondary-fixed": "#dcc9ff",
+              "tertiary": "#61c2ff",
+              "surface-dim": "#060e20",
+              "tertiary-fixed-dim": "#25adf1",
+              "surface-variant": "#192540",
+              "on-primary": "#1c00a0",
+              "on-tertiary-fixed": "#001a29",
+              "outline-variant": "#40485d",
+              "inverse-surface": "#faf8ff",
+              "inverse-primary": "#4e45e4",
+              "surface-bright": "#1f2b49",
+              "error-container": "#a70138",
+              "surface": "#060e20",
+              "surface-container": "#0f1930",
+              "primary-fixed-dim": "#8885ff",
+              "on-background": "#dee5ff",
+              "surface-container-high": "#141f38",
+              "on-surface": "#dee5ff",
+              "on-tertiary": "#003b56",
+              "surface-container-highest": "#192540",
+              "error": "#ff6e84",
+              "on-primary-fixed-variant": "#1a0099",
+              "error-dim": "#d73357",
+              "on-secondary-fixed": "#430097",
+              "on-secondary-fixed-variant": "#6514d6",
+              "on-secondary": "#2b0065",
+              "tertiary-container": "#34b5fa",
+              "primary-fixed": "#9795ff",
+              "tertiary-fixed": "#40bbff",
+              "surface-tint": "#a7a5ff",
+              "primary-dim": "#645efb",
+              "surface-container-lowest": "#000000",
+              "on-primary-container": "#14007e",
+              "on-primary-fixed": "#000000",
+              "background": "#060e20",
+              "on-error-container": "#ffb2b9",
+              "primary-container": "#9795ff",
+              "on-tertiary-container": "#003047"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #060e20;
+            color: #dee5ff;
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#091328]">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full overflow-hidden">
+<img alt="User profile photo" data-alt="close-up portrait of a young man with a confident expression, soft dramatic lighting, cinematic urban atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAW2-ZF-zW81_1IMQQ16tzpnJEfn4n1_CwIo9u-0PmtZFT2ElUaXeXrSlwM-jURlpodHP9KIFf3RZRAZ5lTAKkDAnlpJcjY7_fclfI5InRV8tLOJk9HvPiJmgai8pR65jiF8Y379QGljnZ93c9uqQUmwPc1Te-CefjovkNj9F1Sm-9vOSby91IsxKgsgvAu1ameFx4OQpnZznz_FXgrmslti372oBCHqn4Ezi-BGwyU0cWVpiAulytdmQ6uzO6-BXqhK_RFy2nJ1CgK"/>
+</div>
+<span class="plus-jakarta-sans font-bold text-2xl tracking-tight text-[#a7a5ff]">Editorial Vitality</span>
+</div>
+<button class="material-symbols-outlined text-[#a7a5ff] hover:bg-[#0f1930] transition-colors p-2 rounded-full">group_work</button>
+</header>
+<main class="pt-24 px-6 max-w-7xl mx-auto space-y-10">
+<!-- Profile Hero Section (Intentional Asymmetry) -->
+<section class="relative flex flex-col md:flex-row gap-8 items-end md:items-center">
+<div class="relative">
+<div class="w-32 h-32 md:w-48 md:h-48 rounded-lg overflow-hidden rotate-3 hover:rotate-0 transition-transform duration-500">
+<img alt="Main Profile" data-alt="high-quality editorial portrait of a young male professional, moody lighting, deep indigo and violet highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdU18bv53TDtAPTn9VhOYTihN0yPIJQQT3xDdJGKz1aeGuUrKjwVA6aicPogu1o3G2if-1CijYPKvhcqh_ThykBSyp2rSrorA7baiDivTnq4_Zhx_qN6TtfewxGVnN4w-Sh9Guifzt3u0FpXwY3WqHG4QhtOQSV7OF_vePRMyY7g4QeK9hvBVu7Ynu8bskR9rWbOAWW1bkQbKLKAFE9Va8XQ4fSO2AQ_db_od--wpxSPcO9AvUQO6ORuOQ_7w7z_gsuVe73ufMzkaj"/>
+</div>
+<div class="absolute -bottom-4 -right-4 bg-gradient-to-br from-primary to-primary-dim p-3 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-white text-3xl" style="font-variation-settings: 'FILL' 1;">verified</span>
+</div>
+</div>
+<div class="flex-1 space-y-2">
+<h1 class="font-headline text-5xl md:text-7xl font-extrabold tracking-tighter text-on-background">Julian Thorne</h1>
+<div class="flex flex-wrap gap-3 items-center opacity-80">
+<span class="bg-surface-container-high px-4 py-1 rounded-full text-sm font-semibold tracking-wide uppercase">Academy of Arts</span>
+<span class="bg-surface-container-high px-4 py-1 rounded-full text-sm font-semibold tracking-wide uppercase">Batch 2024</span>
+<span class="bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full text-sm font-semibold tracking-wide uppercase">House of Ravens</span>
+</div>
+</div>
+</section>
+<!-- Bento Grid Stats & Gamification -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+<!-- Level Card -->
+<div class="md:col-span-2 bg-surface-container p-8 rounded-lg relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-8 opacity-10 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-9xl">auto_awesome</span>
+</div>
+<p class="text-sm font-bold text-secondary uppercase tracking-widest mb-2">Current Status</p>
+<h3 class="font-headline text-5xl font-black mb-4">Level 42</h3>
+<div class="w-full bg-surface-variant h-3 rounded-full overflow-hidden">
+<div class="bg-gradient-to-r from-tertiary to-tertiary-dim h-full w-[78%]" style="box-shadow: 0 0 15px rgba(97, 194, 255, 0.4)"></div>
+</div>
+<p class="mt-4 text-sm text-on-surface-variant font-medium">2,450 / 3,000 XP to next rank</p>
+</div>
+<!-- Streak Card -->
+<div class="bg-surface-container-high p-8 rounded-lg flex flex-col justify-between border-l-4 border-secondary shadow-xl">
+<div>
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" style="font-variation-settings: 'FILL' 1;">local_fire_department</span>
+<p class="text-sm font-bold opacity-60 uppercase tracking-widest">Active Streak</p>
+</div>
+<div>
+<h3 class="font-headline text-6xl font-black">18</h3>
+<p class="text-sm font-medium">Days of contribution</p>
+</div>
+</div>
+<!-- Rank Card -->
+<div class="bg-surface-variant p-8 rounded-lg flex flex-col justify-between backdrop-blur-xl bg-opacity-60">
+<div>
+<span class="material-symbols-outlined text-primary text-4xl mb-4">military_tech</span>
+<p class="text-sm font-bold opacity-60 uppercase tracking-widest">Global Rank</p>
+</div>
+<div>
+<h3 class="font-headline text-5xl font-black text-primary">#124</h3>
+<p class="text-sm font-medium">Top 2% of contributors</p>
+</div>
+</div>
+</div>
+<!-- Main Content Area: Skills & Contributions -->
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+<!-- Left: Skills & House Progress -->
+<div class="lg:col-span-1 space-y-10">
+<section>
+<h4 class="font-headline text-2xl font-bold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">psychology</span> Mastery
+                    </h4>
+<div class="flex flex-wrap gap-2">
+<span class="bg-surface-container-highest px-4 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-on-primary transition-all cursor-default">Visual Narratives</span>
+<span class="bg-surface-container-highest px-4 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-on-primary transition-all cursor-default">Editorial Design</span>
+<span class="bg-surface-container-highest px-4 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-on-primary transition-all cursor-default">Typography</span>
+<span class="bg-surface-container-highest px-4 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-on-primary transition-all cursor-default">Creative Direction</span>
+<span class="bg-surface-container-highest px-4 py-2 rounded-full text-sm font-medium hover:bg-primary hover:text-on-primary transition-all cursor-default">Motion Theory</span>
+</div>
+</section>
+<section class="bg-surface-container-low p-6 rounded-lg border-t-2 border-secondary">
+<h4 class="font-headline text-xl font-bold mb-4">House Standings</h4>
+<div class="space-y-6">
+<div class="space-y-2">
+<div class="flex justify-between text-xs font-bold uppercase tracking-wider">
+<span>Ravens (You)</span>
+<span>14,200 pts</span>
+</div>
+<div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-full"></div>
+</div>
+</div>
+<div class="space-y-2 opacity-50">
+<div class="flex justify-between text-xs font-bold uppercase tracking-wider">
+<span>Lions</span>
+<span>12,850 pts</span>
+</div>
+<div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-outline w-[85%]"></div>
+</div>
+</div>
+<div class="space-y-2 opacity-50">
+<div class="flex justify-between text-xs font-bold uppercase tracking-wider">
+<span>Wolves</span>
+<span>9,100 pts</span>
+</div>
+<div class="h-2 bg-surface-variant rounded-full overflow-hidden">
+<div class="h-full bg-outline w-[60%]"></div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right: Contributions & Flows -->
+<div class="lg:col-span-2 space-y-10">
+<section>
+<div class="flex justify-between items-end mb-8">
+<h4 class="font-headline text-2xl font-bold">Recent Contributions</h4>
+<button class="text-sm font-bold text-primary hover:underline">View All</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<!-- Contribution Card 1 -->
+<div class="bg-surface-container-high p-6 rounded-lg group hover:bg-surface-bright transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-surface-variant rounded-lg">
+<span class="material-symbols-outlined text-tertiary">insights</span>
+</div>
+<span class="text-[10px] font-black uppercase text-tertiary tracking-tighter bg-tertiary/10 px-2 py-1 rounded">Flow</span>
+</div>
+<h5 class="font-headline text-lg font-bold group-hover:text-primary transition-colors">Digital Skeuomorphism in 2024</h5>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Exploring the revival of tactile interfaces in premium hardware design ecosystems.</p>
+<div class="mt-6 flex items-center gap-4 text-xs font-bold opacity-60">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">favorite</span> 124</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-sm">forum</span> 18</span>
+</div>
+</div>
+<!-- Contribution Card 2 -->
+<div class="bg-surface-container-high p-6 rounded-lg group hover:bg-surface-bright transition-all cursor-pointer">
+<div class="flex justify-between items-start mb-4">
+<div class="p-2 bg-surface-variant rounded-lg">
+<span class="material-symbols-outlined text-secondary">task_alt</span>
+</div>
+<span class="text-[10px] font-black uppercase text-secondary tracking-tighter bg-secondary/10 px-2 py-1 rounded">Task</span>
+</div>
+<h5 class="font-headline text-lg font-bold group-hover:text-secondary transition-colors">Component Library Audit</h5>
+<p class="text-sm text-on-surface-variant mt-2 line-clamp-2">Standardized 42 core components for the Vitality Design System architecture.</p>
+<div class="mt-6 flex items-center gap-4 text-xs font-bold opacity-60">
+<span class="text-secondary-dim flex items-center gap-1">Completed</span>
+<span>2 days ago</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Badges / Achievements -->
+<section>
+<h4 class="font-headline text-2xl font-bold mb-6">Unlocked Badges</h4>
+<div class="flex gap-6 overflow-x-auto pb-4 scrollbar-hide">
+<div class="flex-shrink-0 w-24 flex flex-col items-center text-center space-y-2">
+<div class="w-16 h-16 rounded-full bg-gradient-to-tr from-yellow-500 to-amber-200 flex items-center justify-center shadow-lg shadow-yellow-500/20">
+<span class="material-symbols-outlined text-surface text-3xl" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tight">First Mover</span>
+</div>
+<div class="flex-shrink-0 w-24 flex flex-col items-center text-center space-y-2">
+<div class="w-16 h-16 rounded-full bg-gradient-to-tr from-purple-500 to-indigo-300 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+<span class="material-symbols-outlined text-surface text-3xl" style="font-variation-settings: 'FILL' 1;">auto_stories</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tight">Librarian</span>
+</div>
+<div class="flex-shrink-0 w-24 flex flex-col items-center text-center space-y-2">
+<div class="w-16 h-16 rounded-full bg-gradient-to-tr from-cyan-500 to-blue-200 flex items-center justify-center shadow-lg shadow-cyan-500/20">
+<span class="material-symbols-outlined text-surface text-3xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tight">Speedster</span>
+</div>
+<div class="flex-shrink-0 w-24 flex flex-col items-center text-center space-y-2 opacity-30">
+<div class="w-16 h-16 rounded-full bg-surface-container-highest border-2 border-dashed border-outline-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl">lock</span>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-tight">Master</span>
+</div>
+</div>
+</section>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#060e20]/60 backdrop-blur-xl rounded-t-[2rem] shadow-[0px_-24px_48px_rgba(0,0,0,0.4)]">
+<a class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Flows</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">forum</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#a7a5ff] to-[#645efb] text-white rounded-full px-6 py-2 active:scale-90 transition-transform" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">person</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>

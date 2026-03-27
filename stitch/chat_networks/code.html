@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Plus+Jakarta+Sans:ital,wght@0,700;0,800;1,700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "tertiary-dim": "#17a8ec",
+            "on-secondary-container": "#e1d0ff",
+            "secondary-container": "#6001d1",
+            "secondary-fixed-dim": "#d0b8ff",
+            "secondary-dim": "#8a4cfc",
+            "outline": "#6d758c",
+            "secondary": "#af88ff",
+            "primary": "#a7a5ff",
+            "on-surface-variant": "#a3aac4",
+            "on-tertiary-fixed-variant": "#003d5a",
+            "inverse-on-surface": "#4d556b",
+            "on-error": "#490013",
+            "surface-container-low": "#091328",
+            "secondary-fixed": "#dcc9ff",
+            "tertiary": "#61c2ff",
+            "surface-dim": "#060e20",
+            "tertiary-fixed-dim": "#25adf1",
+            "surface-variant": "#192540",
+            "on-primary": "#1c00a0",
+            "on-tertiary-fixed": "#001a29",
+            "outline-variant": "#40485d",
+            "inverse-surface": "#faf8ff",
+            "inverse-primary": "#4e45e4",
+            "surface-bright": "#1f2b49",
+            "error-container": "#a70138",
+            "surface": "#060e20",
+            "surface-container": "#0f1930",
+            "primary-fixed-dim": "#8885ff",
+            "on-background": "#dee5ff",
+            "surface-container-high": "#141f38",
+            "on-surface": "#dee5ff",
+            "on-tertiary": "#003b56",
+            "surface-container-highest": "#192540",
+            "error": "#ff6e84",
+            "on-primary-fixed-variant": "#1a0099",
+            "error-dim": "#d73357",
+            "on-secondary-fixed": "#430097",
+            "on-secondary-fixed-variant": "#6514d6",
+            "on-secondary": "#2b0065",
+            "tertiary-container": "#34b5fa",
+            "primary-fixed": "#9795ff",
+            "tertiary-fixed": "#40bbff",
+            "surface-tint": "#a7a5ff",
+            "primary-dim": "#645efb",
+            "surface-container-lowest": "#000000",
+            "on-primary-container": "#14007e",
+            "on-primary-fixed": "#000000",
+            "background": "#060e20",
+            "on-error-container": "#ffb2b9",
+            "primary-container": "#9795ff",
+            "on-tertiary-container": "#003047"
+          },
+          fontFamily: {
+            "headline": ["Plus Jakarta Sans"],
+            "body": ["Inter"],
+            "label": ["Inter"]
+          },
+          borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    body {
+      background-color: #060e20;
+      color: #dee5ff;
+      font-family: 'Inter', sans-serif;
+    }
+    .editorial-gradient {
+      background: linear-gradient(135deg, #a7a5ff 0%, #645efb 100%);
+    }
+    .glass-effect {
+      background: rgba(25, 37, 64, 0.6);
+      backdrop-filter: blur(20px);
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased">
+<header class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4 bg-[#060e20] text-[#a7a5ff]">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-surface-container overflow-hidden ring-2 ring-primary/20">
+<img class="w-full h-full object-cover" data-alt="close-up portrait of a professional woman with a warm expression in a modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZuc_vEwCYgaoh9fO1ad0hVWa6oAamvv5Wvfz-MbGMz4K4B8tEoyVwJy6IQK-TcULGHq_DXuer0m8Wn2ltjTeAlbPSbl4KIfRR16oYE8cZ0xS0hQhuLq8y81oGHpYSqF6Og6v7VSsfAKfg7rCXy7WI8zmoUYFBgnpFSpGaobdKetWiK5iD0p6v1WQTonfmmadnOxGSCtCXtuOW8catOoN8myoJf_fKglYV8qtC33aJpSXUdTvSPHpJGyP7-PEtz3-7Xq6ZhUmKWzez"/>
+</div>
+<h1 class="plus-jakarta-sans font-bold text-2xl tracking-tight text-[#a7a5ff]">Editorial Vitality</h1>
+</div>
+<div class="flex items-center gap-3">
+<button class="w-10 h-10 flex items-center justify-center rounded-full hover:bg-[#0f1930] transition-colors">
+<span class="material-symbols-outlined">group_work</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-4 md:px-8 max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-8">
+<aside class="md:col-span-4 lg:col-span-3 space-y-8">
+<section>
+<h2 class="font-headline text-2xl font-bold mb-6 tracking-tight">Your Networks</h2>
+<div class="space-y-4">
+<div class="p-4 rounded-lg bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary">School</span>
+<div class="flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-tertiary"></div>
+<span class="text-[10px] text-on-surface-variant">12 Active</span>
+</div>
+</div>
+<h3 class="font-headline font-bold text-lg mb-1">St. Jude Alumni</h3>
+<p class="text-xs text-on-surface-variant">2,480 members</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-container border-l-4 border-primary shadow-lg">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary">EO Hub</span>
+<div class="flex items-center gap-1">
+<div class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></div>
+<span class="text-[10px] text-on-surface-variant">42 Active</span>
+</div>
+</div>
+<h3 class="font-headline font-bold text-lg mb-1">Founders Circle</h3>
+<p class="text-xs text-on-surface-variant">156 members</p>
+</div>
+<div class="p-4 rounded-lg bg-surface-container-low transition-all hover:bg-surface-container">
+<div class="flex items-center justify-between mb-2">
+<span class="text-xs font-bold uppercase tracking-widest text-secondary">House</span>
+<div class="flex items-center gap-1">
+<span class="text-[10px] text-on-surface-variant">3 Active</span>
+</div>
+</div>
+<h3 class="font-headline font-bold text-lg mb-1">Skyline Residences</h3>
+<p class="text-xs text-on-surface-variant">89 members</p>
+</div>
+</div>
+</section>
+<section>
+<div class="flex items-center justify-between mb-4">
+<h2 class="font-headline font-bold text-xl">Recent Flows</h2>
+<span class="material-symbols-outlined text-primary cursor-pointer">add_circle</span>
+</div>
+<div class="space-y-3">
+<div class="flex items-center gap-3 p-3 rounded-full bg-surface-container-lowest/50 hover:bg-surface-container transition-colors cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">insights</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Q4 Market Trends</p>
+<p class="text-[10px] text-on-surface-variant">Updated 2m ago</p>
+</div>
+</div>
+<div class="flex items-center gap-3 p-3 rounded-full bg-surface-container-lowest/50 hover:bg-surface-container transition-colors cursor-pointer">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">forum</span>
+</div>
+<div>
+<p class="text-sm font-semibold">Design Systems sync</p>
+<p class="text-[10px] text-on-surface-variant">Updated 1h ago</p>
+</div>
+</div>
+</div>
+</section>
+</aside>
+<div class="md:col-span-8 lg:col-span-9 flex flex-col h-[663px] bg-surface-container-low rounded-lg overflow-hidden relative">
+<div class="px-6 py-4 bg-surface-container flex items-center justify-between z-10">
+<div class="flex items-center gap-4">
+<div class="relative">
+<div class="w-12 h-12 rounded-full overflow-hidden border-2 border-primary/30">
+<img class="w-full h-full object-cover" data-alt="professional male headshot with a friendly smile, clean lighting, soft architectural background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuATSoiw4grIRnAmXUwJi0v5PDwjqQuo-eqP62p5Eg5DNc7-DMUsm-QAIS_fySAjoBUrD0F7mIgcsfni-90bl4sqs3aIjyYDUujiwWlN9oANWVdk960gKESgM7dMN0AcOesWKy--spyJqjNqCH16TCprmm7ebd8nSPWX1y-fgydTJpWrFci2PXMcxmlt3zTMvQ_DvX9IaaCne_omTRRiIChYgIPkG039pTq8AjmENb-0zOGIo3n2O7BEJRuFjQYXLrPKerP_dSCO0ORD"/>
+</div>
+<div class="absolute bottom-0 right-0 w-3 h-3 bg-tertiary rounded-full border-2 border-surface-container"></div>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg leading-none">Founders Circle</h3>
+<p class="text-xs text-on-surface-variant mt-1">Marcus, Elena, and 14 others are online</p>
+</div>
+</div>
+<div class="flex gap-4">
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">videocam</button>
+<button class="material-symbols-outlined text-on-surface-variant hover:text-primary transition-colors">info</button>
+</div>
+</div>
+<div class="flex-1 overflow-y-auto p-6 space-y-6 flex flex-col-reverse">
+<div class="flex items-end gap-3 max-w-[80%] self-start">
+<div class="w-8 h-8 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="portrait of a young female entrepreneur in a minimalist office setting with soft natural light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA5E0WMoq1oURe1BdvrgB9NanQojoVvLkpNRywKTw8G9om_O0dThRqNYkTmjWrwOlPKqutGvrw1t5QT14m9K8C-yEMYS5Y1N0jP6pJapzXKqxuewYE5uBuw8t0oqSHCM_4eMtVlF9PugJTeLwXh5SU5Gev7izKXVVWN_nZWO_s2N359fCg6VJ9oBZyk-3BF7jqcyh0mVkjX5_dsHy_gXH3IzuDdgr5V5JeVe7OyUBcYkG1SzqaHeSDdIqODnrwFRKZv8m6ok96rYpD"/>
+</div>
+<div class="p-4 rounded-2xl rounded-bl-none bg-surface-container text-sm leading-relaxed">
+<p class="font-bold text-secondary text-xs mb-1">Elena Rossi</p>
+            Has anyone reviewed the final proposal for the sustainability initiative? I think the editorial direction needs more "vitality".
+          </div>
+</div>
+<div class="max-w-[80%] self-end">
+<div class="p-4 rounded-2xl rounded-br-none editorial-gradient text-white text-sm shadow-xl shadow-primary/10">
+            Checking it now, Elena. I agree—the first section feels a bit static. Let's push for more asymmetric layouts and richer imagery.
+          </div>
+<div class="flex justify-end mt-1 px-1">
+<span class="text-[10px] text-on-surface-variant">10:42 AM • Seen</span>
+</div>
+</div>
+<div class="flex items-center justify-center py-4">
+<span class="px-4 py-1 rounded-full bg-surface-container-high text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Today</span>
+</div>
+<div class="flex items-end gap-3 max-w-[80%] self-start">
+<div class="w-8 h-8 rounded-full overflow-hidden shrink-0">
+<img class="w-full h-full object-cover" data-alt="man smiling warmly in a casual professional setting with bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAf3FkO-nBafqu5Kw6Sw8IshpkgYz7po17VYdjxOTRMq5TB90VbSG7Rv7Gib5uUx7kjDmq2VklEvygq0nqsHj4HUCBNWydlFEcHkVhwLQvFycgAflF7rYOGOLNT0kyL5qXLL3KHqAkLTEY05j8x_MUUCTkiP8E_B2QX6amsHKn9L7kMo_PHse8u-NFlprhItzep1-FrdZRyaQX0Z10pQxcMp1MdfNRPxZaH8vlQnBHSqn4yFxXUNRGTbKJAqhuffGtT9rl2ZveIQgif"/>
+</div>
+<div class="p-4 rounded-2xl rounded-bl-none bg-surface-container text-sm leading-relaxed">
+<p class="font-bold text-secondary text-xs mb-1">Marcus Chen</p>
+            Just uploaded the latest moodboard to the Flow. Let me know what you think of the new typography pairing.
+          </div>
+</div>
+</div>
+<div class="p-6 bg-surface-container-low">
+<div class="relative flex items-center bg-surface-container-lowest rounded-full p-2 ring-1 ring-outline-variant/20 focus-within:ring-primary/40 transition-all">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined">add</span>
+</button>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-sm px-2 text-on-surface placeholder:text-outline" placeholder="Share your thoughts..." type="text"/>
+<div class="flex gap-2 mr-2">
+<button class="w-10 h-10 flex items-center justify-center text-on-surface-variant hover:text-primary">
+<span class="material-symbols-outlined">mood</span>
+</button>
+<button class="w-10 h-10 flex items-center justify-center editorial-gradient text-white rounded-full shadow-lg hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</main>
+<nav class="fixed bottom-0 w-full z-50 flex justify-around items-center px-4 pb-6 pt-2 bg-[#060e20]/60 backdrop-blur-xl shadow-[0px_-24px_48px_rgba(0,0,0,0.4)] rounded-t-[2rem]">
+<a class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Home</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Flows</span>
+</a>
+<a class="flex flex-col items-center justify-center bg-gradient-to-br from-[#a7a5ff] to-[#645efb] text-white rounded-full px-6 py-2 transition-transform active:scale-90" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">forum</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Chat</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 py-2 hover:text-[#af88ff] transition-all active:scale-90" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="plus-jakarta-sans text-[10px] font-semibold tracking-wide uppercase mt-1">Profile</span>
+</a>
+</nav>
+</body></html>
